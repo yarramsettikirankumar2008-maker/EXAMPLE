@@ -1,1 +1,3 @@
 print("HELLO WORLD")
+sum=a+b
+print(sum)
